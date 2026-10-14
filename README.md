@@ -1,29 +1,177 @@
-<h2 dir="auto"><a id="user-content-about-ben-" class="anchor" aria-hidden="true" href="#about-ben-"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>About Imrul Kayes 👋</h2>
-<br />
-<p dir="auto">💻 I care about Web Design & Development, digital accessibility, and good user experience.</p>
-<p dir="auto">👉 Besides these, I'm a Muslim who believes in Allah and, The Prophet Mohammad (sa:).</p>
-<br/>
-<ul dir="auto">
-    <li>I'm currently working on Front-end Web Development at <a href="https://www.xpeedstudio.com/">XpeedStudio</a></li>
-    <li>I'm currently learning 🌱<a href="https://www.typescriptlang.org/" rel="nofollow">TypeScript</a> Deep Dive.</li>
-    <li>I enjoy learning new code and sharing my Knowledge.</a></li>
-    <li>I spend most of my time coding outstanding projects and learning new code.</a></li>
-    <li>Contact me via <a href="https://www.linkedin.com/in/emimrulkayes/" rel="nofollow">🔗 LinkedIn</a>, <a href="https://www.facebook.com/emimrulkayes71" rel="nofollow">😔 Facebook</a> or <a href="https://twitter.com/emimrulkayes" rel="nofollow">Twitter @emimrulkayes</a></li>
-    <li>Pronouns: he/him</li>
-</ul>
-<p>⚡Fun fact : <strong>I Like to Travel.</strong> I am fascinated by travel because I learn about new cultures and meet people. I especially love visiting art museums and historical landmarks everywhere I go. </p>
+<h1 align="center">Hi, I'm Imrul Kayes 👋</h1>
+
+<h3 align="center">
+  Product Engineer | Web, E-commerce & DevOps
+</h3>
+
+<p align="center">
+  Building digital products, e-commerce solutions, and reliable
+  infrastructure — from development to deployment.
+</p>
+
+<p align="center">
+  <a href="https://imrulkayes.dev">
+    <img src="https://img.shields.io/badge/Portfolio-imrulkayes.dev-18181B?style=flat-square&logo=googlechrome&logoColor=white" alt="Personal Portfolio" />
+  </a>
+  <a href="https://zilency.com">
+    <img src="https://img.shields.io/badge/Zilency-Visit%20Website-18181B?style=flat-square" alt="Zilency" />
+  </a>
+  <a href="https://bongofest.com">
+    <img src="https://img.shields.io/badge/BongoFest-Visit%20Website-18181B?style=flat-square" alt="BongoFest" />
+  </a>
+  <a href="https://www.linkedin.com/in/emimrulkayes/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
+
+---
+
+## About Me
+
+I'm a Product Engineer focused on building practical, maintainable,
+and user-centered digital products.
+
+My work spans frontend engineering, Shopify app and theme development,
+WordPress product development, custom e-commerce solutions,
+web applications, and DevOps.
+
+Currently, I'm working on digital products and engineering projects
+associated with [Zilency](https://zilency.com) and
+[BongoFest](https://bongofest.com).
+
+I enjoy working across the product lifecycle — from understanding
+requirements and building interfaces to implementing application logic,
+configuring infrastructure, and deploying applications.
+
+## What I Work On
+
+- 🛍️ **Shopify Development** — Building Shopify apps, developing themes,
+  integrating APIs, and implementing e-commerce functionality.
+
+- 🧩 **WordPress Engineering** — Developing Gutenberg blocks, custom
+  plugins, and tailored WordPress solutions.
+
+- 🛒 **Custom E-commerce Solutions** — Building flexible e-commerce
+  platforms and shopping experiences around business requirements.
+
+- 💻 **Web & Application Development** — Creating responsive interfaces,
+  reusable components, and custom web applications.
+
+- ⚙️ **DevOps & Infrastructure** — Working with Linux servers, Docker,
+  Nginx, deployment workflows, and infrastructure configuration.
+
+- 🏗️ **Product Engineering** — Translating ideas and requirements into
+  maintainable software with a focus on usability, performance,
+  and reliability.
+
+## Engineering Philosophy
+
+I believe great software comes from thoughtful engineering,
+clear requirements, and a strong understanding of the problems
+a product is meant to solve.
+
+My approach emphasizes:
+
+- 🧱 **Maintainability** — Writing code that is easier to understand,
+  extend, and maintain.
+- 🎯 **User Experience** — Building intuitive and accessible interfaces.
+- 🔌 **Integration** — Connecting applications, services, and APIs
+  into cohesive systems.
+- 🔒 **Reliability** — Paying attention to configuration, security,
+  and dependable application behavior.
+- 🚀 **Continuous Improvement** — Learning through experimentation,
+  practical implementation, and real-world engineering challenges.
+
+## DevOps & Infrastructure
+
+I'm expanding my engineering work beyond application development
+into infrastructure, deployment, and operational reliability.
+
+My current focus includes:
+
+- 🐧 Linux server administration and configuration.
+- 🐳 Containerized development and deployment with Docker.
+- 🌐 Web server configuration and reverse proxy management with Nginx.
+- 🚀 Application deployment and production environment setup.
+- 🔐 Environment configuration and deployment security.
+- ☁️ Server and infrastructure management.
+- 🔄 Improving deployment workflows and application reliability.
+
+I believe understanding how applications are deployed and operated
+is an important part of building reliable software.
+
+## Current Focus
+
+- 🚀 Building and improving real-world digital products.
+- 🛍️ Developing Shopify apps, themes, and e-commerce functionality.
+- 🧩 Working on WordPress and Gutenberg-based products.
+- 💻 Building custom web applications and API integrations.
+- ⚙️ Deepening my DevOps knowledge through hands-on infrastructure,
+  containerization, and deployment.
+- 📦 Improving application architecture, maintainability,
+  and production delivery workflows.
+
+## Featured Projects
+
+I enjoy building products and exploring solutions to practical
+engineering problems.
+
+Explore my public repositories to discover my work across
+application development, e-commerce, WordPress, and other
+engineering projects.
+
+<p align="center">
+  <a href="https://github.com/emimrulkayes?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-Public%20Repositories-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Explore Public Repositories" />
+  </a>
+</p>
 
 <!--
-**emimrulkayes/emimrulkayes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Featured project cards can be added here after selecting
+the appropriate public repositories.
 
-Here are some ideas to get you started:
+Example:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+<p align="center">
+  <a href="YOUR_PUBLIC_REPOSITORY_URL">
+    <img src="YOUR_PROJECT_CARD_IMAGE_URL" alt="Project Name" />
+  </a>
+</p>
 -->
+
+## Collaboration
+
+I'm interested in collaborating on meaningful projects involving:
+
+- Product engineering and application development.
+- Shopify apps, themes, and integrations.
+- WordPress and Gutenberg-based products.
+- Custom e-commerce platforms and solutions.
+- API integrations and reusable software components.
+- DevOps, infrastructure, and deployment workflows.
+
+I value thoughtful collaboration, continuous learning,
+and building software that solves real problems.
+
+## Let's Connect
+
+I'm always happy to connect with developers, product builders,
+and people interested in creating useful digital products.
+
+- 🌐 **Personal Portfolio:** [imrulkayes.dev](https://imrulkayes.dev)
+- 🏢 **Zilency:** [zilency.com](https://zilency.com)
+- 🎪 **BongoFest:** [bongofest.com](https://bongofest.com)
+- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/emimrulkayes/)
+- 🐦 **X / Twitter:** [@emimrulkayes](https://twitter.com/emimrulkayes)
+
+## Beyond the Code
+
+When I'm away from coding, I enjoy traveling, exploring new places,
+learning about different cultures, and visiting historical landmarks
+and museums.
+
+---
+
+<p align="center">
+  Building products. Engineering solutions. Shipping with confidence.
+</p>
