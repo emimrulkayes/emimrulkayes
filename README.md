@@ -1,177 +1,36 @@
-<h1 align="center">Hi, I'm Imrul Kayes 👋</h1>
 
-<h3 align="center">
-  Product Engineer | Web, E-commerce & DevOps
-</h3>
 
-<p align="center">
-  Building digital products, e-commerce solutions, and reliable
-  infrastructure — from development to deployment.
-</p>
+# <a href="https://imrulkayes.dev/contact/"><img align="right" src="https://img.shields.io/badge/Available%20for%20Project%20Collaboration-1A7F37?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI%2BPHJlY3QgeD0iMiIgeT0iNyIgd2lkdGg9IjIwIiBoZWlnaHQ9IjE0IiByeD0iMiIvPjxwYXRoIGQ9Ik04IDdWNGExIDEgMCAwIDEgMS0xaDZhMSAxIDAgMCAxIDEgMXYzTTIgMTNoMjAiLz48L3N2Zz4%3D" height="30" alt="Available for Project Collaboration" /></a>Md Imrul Kayes
 
-<p align="center">
-  <a href="https://imrulkayes.dev">
-    <img src="https://img.shields.io/badge/Portfolio-imrulkayes.dev-18181B?style=flat-square&logo=googlechrome&logoColor=white" alt="Personal Portfolio" />
-  </a>
-  <a href="https://zilency.com">
-    <img src="https://img.shields.io/badge/Zilency-Visit%20Website-18181B?style=flat-square" alt="Zilency" />
-  </a>
-  <a href="https://bongofest.com">
-    <img src="https://img.shields.io/badge/BongoFest-Visit%20Website-18181B?style=flat-square" alt="BongoFest" />
-  </a>
-  <a href="https://www.linkedin.com/in/emimrulkayes/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+**Software Engineer & Product Builder | DevOps, Web & E-commerce**
 
----
+[![Portfolio: imrulkayes.dev](https://img.shields.io/badge/View%20My%20Portfolio-imrulkayes.dev-0A66C2?style=for-the-badge)](https://imrulkayes.dev/)
 
-## About Me
-
-I'm a Product Engineer focused on building practical, maintainable,
-and user-centered digital products.
-
-My work spans frontend engineering, Shopify app and theme development,
-WordPress product development, custom e-commerce solutions,
-web applications, and DevOps.
-
-Currently, I'm working on digital products and engineering projects
-associated with [Zilency](https://zilency.com) and
-[BongoFest](https://bongofest.com).
-
-I enjoy working across the product lifecycle — from understanding
-requirements and building interfaces to implementing application logic,
-configuring infrastructure, and deploying applications.
-
-## What I Work On
-
-- 🛍️ **Shopify Development** — Building Shopify apps, developing themes,
-  integrating APIs, and implementing e-commerce functionality.
-
-- 🧩 **WordPress Engineering** — Developing Gutenberg blocks, custom
-  plugins, and tailored WordPress solutions.
-
-- 🛒 **Custom E-commerce Solutions** — Building flexible e-commerce
-  platforms and shopping experiences around business requirements.
-
-- 💻 **Web & Application Development** — Creating responsive interfaces,
-  reusable components, and custom web applications.
-
-- ⚙️ **DevOps & Infrastructure** — Working with Linux servers, Docker,
-  Nginx, deployment workflows, and infrastructure configuration.
-
-- 🏗️ **Product Engineering** — Translating ideas and requirements into
-  maintainable software with a focus on usability, performance,
-  and reliability.
-
-## Engineering Philosophy
-
-I believe great software comes from thoughtful engineering,
-clear requirements, and a strong understanding of the problems
-a product is meant to solve.
-
-My approach emphasizes:
-
-- 🧱 **Maintainability** — Writing code that is easier to understand,
-  extend, and maintain.
-- 🎯 **User Experience** — Building intuitive and accessible interfaces.
-- 🔌 **Integration** — Connecting applications, services, and APIs
-  into cohesive systems.
-- 🔒 **Reliability** — Paying attention to configuration, security,
-  and dependable application behavior.
-- 🚀 **Continuous Improvement** — Learning through experimentation,
-  practical implementation, and real-world engineering challenges.
+I build digital products and run the infrastructure behind them. With 6+ years of experience shipping products, I work across React and Next.js frontends, WordPress, Shopify, and AI-powered solutions, and take them to production with Docker, Nginx, and Linux. I am currently building [Zilency](https://zilency.com).
 
 ## DevOps & Infrastructure
 
-I'm expanding my engineering work beyond application development
-into infrastructure, deployment, and operational reliability.
+<img src="https://img.shields.io/badge/Git-18181B?style=for-the-badge&logo=git&logoColor=F05032" height="40" alt="Git" /> <img src="https://img.shields.io/badge/Docker-18181B?style=for-the-badge&logo=docker&logoColor=2496ED" height="40" alt="Docker" /> <img src="https://img.shields.io/badge/Linux-18181B?style=for-the-badge&logo=linux&logoColor=FCC624" height="40" alt="Linux" /> <img src="https://img.shields.io/badge/Nginx-18181B?style=for-the-badge&logo=nginx&logoColor=009639" height="40" alt="Nginx" />
 
-My current focus includes:
+- **Version Control & Collaboration:** Git-based team workflows
+- **CI/CD:** automated build, test, and deployment pipelines
+- **Containerization:** Docker-based development and production deployment
+- **Infrastructure as Code & Configuration Management:** repeatable server and environment setup
+- **DevSecOps:** code quality checks and deployment security
+- **Monitoring, Logging & Observability:** visibility into application and server health
+- **Servers:** Linux administration, Nginx, and reverse proxy management
 
-- 🐧 Linux server administration and configuration.
-- 🐳 Containerized development and deployment with Docker.
-- 🌐 Web server configuration and reverse proxy management with Nginx.
-- 🚀 Application deployment and production environment setup.
-- 🔐 Environment configuration and deployment security.
-- ☁️ Server and infrastructure management.
-- 🔄 Improving deployment workflows and application reliability.
+## Software Engineering
 
-I believe understanding how applications are deployed and operated
-is an important part of building reliable software.
+| Area | Focus |
+| :--- | :--- |
+| **Frontend & Product** | React, Next.js, TypeScript |
+| **Backend & Data** | Node.js, PostgreSQL, MongoDB |
+| **CMS & Commerce** | WordPress, Gutenberg, WooCommerce, Shopify themes and apps |
+| **AI & Automation** | LLM API integration, AI agents, workflow automation |
 
-## Current Focus
+## Contact
 
-- 🚀 Building and improving real-world digital products.
-- 🛍️ Developing Shopify apps, themes, and e-commerce functionality.
-- 🧩 Working on WordPress and Gutenberg-based products.
-- 💻 Building custom web applications and API integrations.
-- ⚙️ Deepening my DevOps knowledge through hands-on infrastructure,
-  containerization, and deployment.
-- 📦 Improving application architecture, maintainability,
-  and production delivery workflows.
+See my projects and services at **[imrulkayes.dev](https://imrulkayes.dev/)**, or reach me directly:
 
-## Featured Projects
-
-I enjoy building products and exploring solutions to practical
-engineering problems.
-
-Explore my public repositories to discover my work across
-application development, e-commerce, WordPress, and other
-engineering projects.
-
-<p align="center">
-  <a href="https://github.com/emimrulkayes?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore-Public%20Repositories-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Explore Public Repositories" />
-  </a>
-</p>
-
-<!--
-Featured project cards can be added here after selecting
-the appropriate public repositories.
-
-Example:
-
-<p align="center">
-  <a href="YOUR_PUBLIC_REPOSITORY_URL">
-    <img src="YOUR_PROJECT_CARD_IMAGE_URL" alt="Project Name" />
-  </a>
-</p>
--->
-
-## Collaboration
-
-I'm interested in collaborating on meaningful projects involving:
-
-- Product engineering and application development.
-- Shopify apps, themes, and integrations.
-- WordPress and Gutenberg-based products.
-- Custom e-commerce platforms and solutions.
-- API integrations and reusable software components.
-- DevOps, infrastructure, and deployment workflows.
-
-I value thoughtful collaboration, continuous learning,
-and building software that solves real problems.
-
-## Let's Connect
-
-I'm always happy to connect with developers, product builders,
-and people interested in creating useful digital products.
-
-- 🌐 **Personal Portfolio:** [imrulkayes.dev](https://imrulkayes.dev)
-- 🏢 **Zilency:** [zilency.com](https://zilency.com)
-- 🎪 **BongoFest:** [bongofest.com](https://bongofest.com)
-- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/emimrulkayes/)
-- 🐦 **X / Twitter:** [@emimrulkayes](https://twitter.com/emimrulkayes)
-
-## Beyond the Code
-
-When I'm away from coding, I enjoy traveling, exploring new places,
-learning about different cultures, and visiting historical landmarks
-and museums.
-
----
-
-<p align="center">
-  Building products. Engineering solutions. Shipping with confidence.
-</p>
+[Email](mailto:hello@imrulkayes.dev) · [LinkedIn](https://www.linkedin.com/in/emimrulkayes/) · [X](https://x.com/emimrulkayes)
